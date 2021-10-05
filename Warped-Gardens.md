@@ -14,7 +14,11 @@ If the skeleton carries a bow, it carries a Warped Bow that is enchanted with Pu
 
 Has a 40% chance to drop 1-3 candy corn.
 
+## Warped Warden
 
+### Loot
+
+Drops 1-6 Candy Corn and 1 Sculk Sensor.
 
 # Chest Loot
 
