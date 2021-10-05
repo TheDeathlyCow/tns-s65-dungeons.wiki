@@ -16,6 +16,8 @@ Has a 40% chance to drop 1-3 candy corn.
 
 ## Warped Warden
 
+A miniboss mob that carries a [Warped Sword](https://github.com/TheDeathlyCow/tns-s65-dungeons/wiki/Warped-Sword) enchanted with Sharpness IV, Fire Aspect II, and Sweeping III. This sword will never drop. Wears a Netherite Chesplate enchanted with Protection III and Projectile Protection X. Wears a Sculk Sensor on its head. Has 40 health, 1 knockback resistance, 12 base armour, and 10 armour toughness.
+
 ### Loot
 
 Drops 1-6 Candy Corn and 1 Sculk Sensor.
