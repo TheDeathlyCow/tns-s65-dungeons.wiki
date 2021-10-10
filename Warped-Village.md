@@ -33,4 +33,9 @@ Drops 1-6 Candy Corn and has a 75% chance of dropping 1 Sculk Sensor.
 # Boss
 
 # Trader
-
+The trader is located at `494 71 -1663`, in front of the wagon. He is a wandering trader, so he likes to go invisible at night. These are his trades:
+* 64 candy corn + 4 diamonds ---> 1 warped diamond
+* 12 warped diamonds + 1 eye of ender ---> 1 Warped Sword
+* 32 candy corn ---> 1 bundle
+* 64 candy corn + 64 netherite ingots ---> 1 spawner (max 3)
+* 32 candy corn ---> 1 budding amethyst
