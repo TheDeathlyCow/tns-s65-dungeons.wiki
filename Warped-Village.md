@@ -30,7 +30,15 @@ Drops 1-6 Candy Corn and has a 75% chance of dropping 1 Sculk Sensor.
 
 # Chest Loot
 
+The chests contain a mix of candy corn, iron, gold, diamonds, and copper. There is a chest hidden somewhere with a unique cosmetic and a small amount of netherite. 
+
 # Boss
+
+The boss has 3 stages. Each stage gets progressively harder. The boss will periodically spawn minions to protect itself. To start the boss fight, approach the shrine close to the lava.
+
+## Loot
+
+Each stage of the boss fight drops 3-6 candy corn on death, and if not killed with a projectile, a random spawn egg. 
 
 # Trader
 The trader is located at `494 71 -1663`, in front of the wagon. He is a wandering trader, so he likes to go invisible at night. These are his trades:
