@@ -7,7 +7,7 @@ An endermite with a 50% chance of spawning invisible.
 Has a 20% chance to drop 1-2 candy corn.
 
 ## Warped Skeleton
-A skeleton with an upside-down head. The Warped Skeleton has 24 health points, 4 armour, and 1 knockback resistance. If it spawns with a bow, it has a 2% of dropping that bow. Has a 50% chance of spawning with a sword. Has a 50% chance of spawning with a bow. 
+A skeleton with an upside-down head. The Warped Skeleton has 24 health points, 4 armour, and 1 knockback resistance. If it spawns with a bow, it has a 2% of dropping that bow. Has a 33% chance of spawning with a sword. Has a 33% chance of spawning with a bow. Has a 33% chance of spawning with an axe. 
 
 May sometimes spawn upside-down.
 
@@ -18,11 +18,14 @@ Has a 40% chance to drop 1-3 candy corn.
 
 ## Warped Spirit
 
+Similar to the Warped Skeletons, but stronger. Will spawn with either a sword or a bow. 
+
 ### Loot
+Drops 1-6 candy corn. Has a 10% chance to drop its head. It's head is enchanted with special enchantments that decrease the player's maximum health by 50%, but increase movement speed by 20%. 
 
 ## Warped Warden
 
-A miniboss mob that carries a [Warped Sword](https://github.com/TheDeathlyCow/tns-s65-dungeons/wiki/Warped-Sword) enchanted with Sharpness IV, Fire Aspect II, and Sweeping III. This sword will never drop. Wears a Netherite Chesplate enchanted with Protection III and Projectile Protection X. Wears a Sculk Sensor on its head. Has 40 health, 1 knockback resistance, 12 base armour, and 10 armour toughness.
+A miniboss mob that carries a Warped Sword enchanted with Sharpness IV, Fire Aspect II, and Sweeping III. This sword will never drop. Wears a Netherite Chesplate enchanted with Protection III and Projectile Protection X. Wears a Sculk Sensor on its head. Has 40 health, 1 knockback resistance, 12 base armour, and 10 armour toughness.
 
 ### Loot
 
